@@ -12,7 +12,7 @@ $ git clone https://github.com/okteto/python-getting-started
 
 ## Install the Okteto CLI
 
-If you haven't already, install the [Okteto CLI](https://okteto.com/docs/getting-started/installation) in your local machine.
+If you haven't already, install the [Okteto CLI](https://www.okteto.com/docs/get-started/install-okteto-cli/) in your local machine.
 
 ## Get your Okteto Cloud credentials
 
